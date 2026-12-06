@@ -1,5 +1,9 @@
 # Rubik's Cube Solver — Track A
 
+[![make.fun](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/Abkhas/rubiks-cube-entry/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/Abkhas/rubiks-cube-entry/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+
 Six-view secure-first two-phase solver for `rubiks-cube-solver-01-run-20261206`.
 
 Per cube, in each of six orientations (a different face on top): secure a solution of
